@@ -6,15 +6,12 @@ charts:
     title: Three KakaoTalk addresses were blocked everywhere except Omsk
     subtitle: Access to 17 BiP and KakaoTalk addresses from eight points in Russia, 29–30 July 2026; status at 15:08 UTC on 30 July
     language: en
-    output_profile: wordpress_article
     source: The Riposte, “KakaoTalk and BiP Are Being Blocked in Russia”
     data_source: Teplitsa of Social Technologies measurements
     source_url: https://riposte.levelflow.org/2026/07/kakaoblock/
     data_url: null
     as_of: 2026-07-30
     caveat: null
-    approved_on: 2026-12-20
-    version: riposte-kakaoblock-matrix-en-article-v001
     files:
       svg:
         path: riposte-kakaoblock-matrix-en-article.svg
@@ -25,5 +22,3 @@ charts:
       data:
         path: riposte-kakaoblock-matrix-en-article.csv
         sha256: 86ecafe7bae7755a104aef446015664c02b009d3ff1e32e1f99fa832533b4b34
-    versions:
-      - riposte-kakaoblock-matrix-en-article-v001
