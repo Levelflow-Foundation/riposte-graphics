@@ -6,3 +6,4 @@ Links are stable: the latest version of each graphic keeps the same address; ear
 
 ## Articles
 
+- [riposte-kakaoblock](articles/riposte-kakaoblock/): Three KakaoTalk addresses were blocked everywhere except Omsk
