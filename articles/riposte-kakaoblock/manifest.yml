@@ -15,10 +15,10 @@ charts:
     files:
       svg:
         path: riposte-kakaoblock-matrix-en-article.svg
-        sha256: 4e7c152db9a7a1fec4b2aa12e02ef2faadab99b8b8cd9a4bc0c78058a479d562
+        sha256: a4c093875f3723fcdccf6013825fd8d1e716439440cf468567c623680900ebf6
       png:
         path: riposte-kakaoblock-matrix-en-article.png
-        sha256: 8542e574a13cc8448aaa9fa37e0a0490daad9148f5053f116b8fcb9184ab1ba2
+        sha256: e12ecab508bd2ef0a562ac85ad21caa476bcae7111437456dabba3ccd5dd749d
       data:
         path: riposte-kakaoblock-matrix-en-article.csv
         sha256: 86ecafe7bae7755a104aef446015664c02b009d3ff1e32e1f99fa832533b4b34
