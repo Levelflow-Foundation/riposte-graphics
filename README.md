@@ -6,6 +6,14 @@ Approved graphics for The Riposte articles and the data behind them. License: CC
 
 ## Articles
 
+### [riposte-bpla-shutdowns](articles/riposte-bpla-shutdowns/)
+
+1 graphic · as of 2026-11-22
+
+<a href="articles/riposte-bpla-shutdowns/"><img src="articles/riposte-bpla-shutdowns/drone-or-sources-en-article.png" width="200" alt="Outages are no more likely in a region after military incidents"></a>
+
+- Outages are no more likely in a region after military incidents
+
 ### [KakaoTalk and BiP Are Being Blocked in Russia](articles/riposte-kakaoblock/)
 
 1 graphic · as of 2026-07-30 · [article](https://riposte.levelflow.org/2026/07/kakaoblock/)
