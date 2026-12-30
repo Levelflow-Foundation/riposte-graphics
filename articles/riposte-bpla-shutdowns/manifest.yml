@@ -1,0 +1,24 @@
+schema_version: 1
+article_id: riposte-bpla-shutdowns
+license: CC BY 4.0
+charts:
+  - name: drone-or-sources-en-article
+    title: Outages are no more likely in a region after military incidents
+    subtitle: "Odds ratio with 95% intervals: outage on the day after an incident vs. other days in the same region, 22 September – 22 November 2026"
+    language: en
+    source: editors' calculation
+    data_source: IODA, shutdown.fyi, Runet Monitor map; editors' calculation
+    source_url: null
+    data_url: null
+    as_of: 2026-11-22
+    caveat: If an interval crosses 1, no link was found.
+    files:
+      svg:
+        path: drone-or-sources-en-article.svg
+        sha256: 4f0e67589f8c9ccb1c69a7442aa93c6216251e372f8db5399e554f68c0285a04
+      png:
+        path: drone-or-sources-en-article.png
+        sha256: 63c6149e5f8bef3a274453786eb57eac02abc808bc2472ec971ae34c743a4bbf
+      data:
+        path: drone-or-sources-en-article.csv
+        sha256: a314da57b76f3adc60827634b03cf49c3bf3df3d3e1cb0524625b90db02e3ea4

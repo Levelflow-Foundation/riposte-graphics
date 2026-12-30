@@ -1,0 +1,264 @@
+schema_version: 1
+article_id: riposte-2026-wrapped
+license: CC BY 4.0
+charts:
+  - name: razbor58-ai-state-en-article
+    title: Roskomnadzor says its AI traffic filter is already working
+    subtitle: What Russian authorities planned, adopted and reported on AI in 2026
+    language: en
+    source: Forbes, Kommersant, Meduza, law No. 243-FZ
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-11-13
+    caveat: The filter’s launch is known only from Roskomnadzor. The draft plan’s target is to detect 70% of blocked VPN services with AI; the digital ministry says the current version has no such figures.
+    files:
+      svg:
+        path: razbor58-ai-state-en-article.svg
+        sha256: 2326ff8b1d13483e3ebe1c714c182ef9687909f542ebe5be98943d40506086b3
+      png:
+        path: razbor58-ai-state-en-article.png
+        sha256: 41bf381a01964029282e9665f75d2720c4f34281e60f3e3179141691b643d500
+      data:
+        path: razbor58-ai-state-en-article.csv
+        sha256: 36f249454474f556dd5843dc52cc05c4b906712e7b6961b1f67439ced3cea091
+  - name: razbor58-allowlist-contents-en-article
+    title: Regional resources make up over a third of Russia’s allowlists
+    subtitle: 791 websites and services meant to work when mobile internet is restricted, by category
+    language: en
+    source: List compiled by Teplitsa and Na Svyazi
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-21
+    caveat: The digital ministry cites 900 resources; no full list is public. “Other” covers utilities, NGOs, leisure, weather and unidentified resources.
+    files:
+      svg:
+        path: razbor58-allowlist-contents-en-article.svg
+        sha256: 51ef4fde14177b744e7281ca6cc71e453eb9b0428a62837f0e6d0e0de6fa418e
+      png:
+        path: razbor58-allowlist-contents-en-article.png
+        sha256: 1578e6d14a2ade3c316dd1446e311bc4cfedd352383c808b497e7fd8b2f9cd3e
+      data:
+        path: razbor58-allowlist-contents-en-article.csv
+        sha256: 046da11c6258eede3e8d53ee4d58317e088f4b5ac84a77e4a816899ea317b425
+  - name: razbor58-allowlist-hosting-en-article
+    title: Almost half of allowlisted domains sit on shared networks
+    subtitle: 690 domains from Russian mobile operators’ allowlists, by type of network
+    language: en
+    source: Operators’ allowlists; Teplitsa calculations
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-10
+    caveat: CDNs serve copies of a website from nearby servers. Network type is determined by its owner.
+    files:
+      svg:
+        path: razbor58-allowlist-hosting-en-article.svg
+        sha256: 024df8bf612ef61698be20315295cdd788343066c811ac2cc88eac8d2605cc3c
+      png:
+        path: razbor58-allowlist-hosting-en-article.png
+        sha256: d3ac5e451f540bdd3b8fde533f604754d70a0c74692127192839be3e66666347
+      data:
+        path: razbor58-allowlist-hosting-en-article.csv
+        sha256: 2b258c8d374c152d43f702890a3b505fb39c59b1dda97da4d0e25d2e9fce94b9
+  - name: razbor58-allowlist-regions-en-article
+    title: Russia has switched on mobile allowlists in 77 of its 83 regions
+    subtitle: Regions where the allowlist mode was used at least once, September 2025 to October 2026
+    language: en
+    source: Novaya Gazeta Europe, Na Svyazi, IStories, Verstka, Monitor Runeta
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-10-29
+    caveat: Counts come from different projects. Occupied territories of Ukraine are excluded.
+    files:
+      svg:
+        path: razbor58-allowlist-regions-en-article.svg
+        sha256: c697f940ab4b88be2c41dd10f0e21ad814212b1b396f646db7482e8755fc8b42
+      png:
+        path: razbor58-allowlist-regions-en-article.png
+        sha256: f49cbe7fb68c98f9f4daf0691c1d2c21dff96e67ac057e7a19d31a36e9ffbd69
+      data:
+        path: razbor58-allowlist-regions-en-article.csv
+        sha256: d43cabb054d06f759f5910d04adc6f1b264fe5cbfd04030ff11ff589288125bc
+  - name: razbor58-antifraud-en-article
+    title: Russia’s anti-fraud laws reach phones and browsers in 2027
+    subtitle: Selected rules of the two laws, by the date they take effect
+    language: en
+    source: Laws No. 41-FZ and No. 210-FZ, RBC, Pravo.ru
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-25
+    caveat: Not all rules are shown. IMEI is the number by which a network recognises a device.
+    files:
+      svg:
+        path: razbor58-antifraud-en-article.svg
+        sha256: 5062400d6018f849353d3fc7610915bc5199bb3bfb6e4ba15840ad79ba49a59d
+      png:
+        path: razbor58-antifraud-en-article.png
+        sha256: 80c3c2c83f1afdb3c805bea50723e72bfaf4cf1523ca48a99dac2368cd8bc462
+      data:
+        path: razbor58-antifraud-en-article.csv
+        sha256: 37f797e9b1ad0918db82a290a5c2c990f7714694106fc68cd5fed5e5fa9a74ed
+  - name: razbor58-blocking-budget-en-article
+    title: Russia approved twice as much for its blocking system as planned
+    subtitle: Federal budget spending on the internet blocking system, by year
+    language: en
+    source: Russian federal budget; Teplitsa and The Riposte, Analysis No. 58
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-29
+    caveat: null
+    files:
+      svg:
+        path: razbor58-blocking-budget-en-article.svg
+        sha256: 7e52cc9cb0c0523b32ac5595f994ba367817905c9823bfe56b2ba5fa6ac1fa9a
+      png:
+        path: razbor58-blocking-budget-en-article.png
+        sha256: ab23d3cc5c484ee75c83033e73e8bed9a336d64ca073c7579bdd50fa8f35845f
+      data:
+        path: razbor58-blocking-budget-en-article.csv
+        sha256: d5ec61aaa0f1ea2ce8f4cf0708d0b14f0bfd1a442b992a92eea658772a3091dc
+  - name: razbor58-certificates-en-article
+    title: Russian certificates reached 16,534 new domains in seven months, over eight times the 2025 rate
+    subtitle: Domains appearing for the first time in Russian certificate transparency logs, by month
+    language: en
+    source: Yandex, VK and ministry logs via ru-ct-mirror; Teplitsa calculations
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-29
+    caveat: Each domain is counted once. Certificates from both Russian centres, NUC and TCI, are included. December is incomplete.
+    files:
+      svg:
+        path: razbor58-certificates-en-article.svg
+        sha256: d83d70d09ba1018ea71765367fd868ba8efb1ed418b467f0235d664bde8b74eb
+      png:
+        path: razbor58-certificates-en-article.png
+        sha256: d1f02e9161d8280becf12a3606f3caa3f289e7cf373edd8128feb88b20e63229
+      data:
+        path: razbor58-certificates-en-article.csv
+        sha256: e635bd40709575e9a292fefea34292790d37c1b4d8c71a851750b99be3e18b93
+  - name: razbor58-foreign-traffic-en-article
+    title: Russia’s plan to charge for foreign traffic is now in a draft law
+    subtitle: Decisions and proposals on limiting foreign traffic for mobile users, 2026
+    language: en
+    source: Forbes, Kommersant, RBC, digital ministry; timeline by Teplitsa
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-14
+    caveat: The dates of 21 May, 5 October, 28 October and 14 December are those of media reports. The 50 GB figure comes from a Kommersant source. The cap, fee and start date are not set.
+    files:
+      svg:
+        path: razbor58-foreign-traffic-en-article.svg
+        sha256: 0feec76bf8a72c2cc82f6047991c53d12893e369c5ce499e06e2a7739a0527fc
+      png:
+        path: razbor58-foreign-traffic-en-article.png
+        sha256: 6e9fd240b980607140c724d46870c2094916d22a407d867011f47d8520600508
+      data:
+        path: razbor58-foreign-traffic-en-article.csv
+        sha256: cc21b98a7b2a57f297b0efcd13ee7bbc5668f55fd149c4c8f745e9871ee6ee31
+  - name: razbor58-google-dns-en-article
+    title: In Novosibirsk, queries to Google DNS are hijacked or blocked
+    subtitle: What happens to queries sent to 8.8.8.8 over four protocols
+    language: en
+    source: Teplitsa and The Riposte, Analysis No. 58
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-28
+    caveat: One test point in each city. “Reply not from Google” means another server answered.
+    files:
+      svg:
+        path: razbor58-google-dns-en-article.svg
+        sha256: f09fc97753e1f3a068a1a031f5a316c5dbd2dd46dff9d79ff3ca42a9147b6cc9
+      png:
+        path: razbor58-google-dns-en-article.png
+        sha256: a224c26f561c76222e89bddb6e8b1486bc4fa73a4f02b00ea96ae51a65c3f2fa
+      data:
+        path: razbor58-google-dns-en-article.csv
+        sha256: a740f19cfe698352eccbf8d714675e4e8c93360822b5ff07c438b66c45940590
+  - name: razbor58-operators-en-article
+    title: Russia has a third fewer telecom operators than in early 2024
+    subtitle: Companies and sole traders licensed for data, telematics or mobile services, by month
+    language: en
+    source: Roskomnadzor licence register; Teplitsa calculations
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-14
+    caveat: "Counted by taxpayer number: one operator can hold several licences. Sharp drops reflect licences that ended in batches, not companies leaving the market in one month."
+    files:
+      svg:
+        path: razbor58-operators-en-article.svg
+        sha256: ed4c04613585edd22a01c6bcb782552b8bf48973679ffe52f2dd5d4ec5f0c57c
+      png:
+        path: razbor58-operators-en-article.png
+        sha256: 01dd7835381319960afaa61e2c31352d9a0fd5517d79d5cc1ace67a124536c66
+      data:
+        path: razbor58-operators-en-article.csv
+        sha256: 8f00481b7c033978726e99ec807142a6cef5d1e333e67bdcc37c7a5486b4a034
+  - name: razbor58-ru-owners-en-article
+    title: Since July, .RU no longer shows which companies own domains
+    subtitle: Recorded changes of .RU domain holders per month, January 2025 to December 2026
+    language: en
+    source: statonline.ru; WHOIS check on whois.ru; Teplitsa calculations
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-28
+    caveat: The last recorded change is dated 11 July. Since 22 July the registry has left company names and taxpayer numbers blank. In many April and May records only the spelling of the company name changes.
+    files:
+      svg:
+        path: razbor58-ru-owners-en-article.svg
+        sha256: f5229b1a884da1717338fd3c58d96af52ac4c704428e282b716baa7ea7bee38b
+      png:
+        path: razbor58-ru-owners-en-article.png
+        sha256: 119fc9a26d9a54abe65c570269b8d9e706d43f6d7a208b1aa166b735489777e9
+      data:
+        path: razbor58-ru-owners-en-article.csv
+        sha256: dee6bc6c139ac6c5da1f48d5c15797ae4a5fa335d5eb9bf4edc8aeb9ef6353d2
+  - name: razbor58-services-en-article
+    title: All five services were disrupted in December, and Wikipedia was blocked every two hours
+    subtitle: Months of 2026 when the services failed to open or worked with disruptions in Russia
+    language: en
+    source: Teplitsa and The Riposte, Analysis No. 58
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-28
+    caveat: TSPU is state-run filtering equipment. A month is filled even if a disruption lasted hours.
+    files:
+      svg:
+        path: razbor58-services-en-article.svg
+        sha256: d3f3640c63e8c198fc83dc427c20a2d59698bcba36026a63a3b13961c1e24798
+      png:
+        path: razbor58-services-en-article.png
+        sha256: 859734d536986e204d7bbf22172b08953b86bfee30a58d93c33a23a43b0030de
+      data:
+        path: razbor58-services-en-article.csv
+        sha256: 584b748e02eebe96dcf05988c4a307d50538ea4d58fd170bb9197c7b9c9f8f11
+  - name: razbor58-telegram-max-en-article
+    title: Russia blocked Telegram in spring, and Max disappeared from the App Store and Google Play in summer
+    subtitle: Key events of 2026. Bars show the share of OONI tests in which Telegram failed
+    language: en
+    source: OONI, Interfax, Meduza, Radio Svoboda, The Insider, te-st.org
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-27
+    caveat: null
+    files:
+      svg:
+        path: razbor58-telegram-max-en-article.svg
+        sha256: 50823bb0b9e42e246cf2822b5def49637026e60b0afe0c70fda552d040fd25b7
+      png:
+        path: razbor58-telegram-max-en-article.png
+        sha256: 213304208e295c21c47fda600e7d7988894a446c36b47dea26e473c565dbba06
+      data:
+        path: razbor58-telegram-max-en-article.csv
+        sha256: 9d2bd915e3db39475e9cba8afe1004b4071b9f79bdb969c790c0176ac8b8e8e4

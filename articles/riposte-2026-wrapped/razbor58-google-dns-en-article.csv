@@ -1,0 +1,5 @@
+protocol,spb_aug,spb_dec,nsk_dec
+UDP 53,timeout,available,error
+TCP 53,available,available,error
+DoT 853,available,available,blocked
+DoH 443,available,available,blocked

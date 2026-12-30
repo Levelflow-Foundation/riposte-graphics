@@ -1,0 +1,7 @@
+domain,description,failed_sni_pct,failed_ip_pct
+ru.wikipedia.org,Russian Wikipedia,83,73
+ru.m.wikipedia.org,its mobile version,73,74
+en.wikipedia.org,English Wikipedia,87,80
+upload.wikimedia.org,images and other files,76,71
+commons.wikimedia.org,Commons file repository,76,71
+wikidata.org,fact database,0,77

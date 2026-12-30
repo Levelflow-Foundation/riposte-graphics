@@ -1,0 +1,4 @@
+source,odds_ratio,ci_low,ci_high
+Runet Monitor map,0.95,0.49,1.73
+IODA signals,1.02,0.25,3.10
+shutdown.fyi anomalies,1.60,0.21,48.7

@@ -1,0 +1,24 @@
+schema_version: 1
+article_id: riposte-wikipedia-blocking
+license: CC BY 4.0
+charts:
+  - name: wikimedia-domains-sni-ip-riposte-en-article
+    title: When Russia blocks Wikipedia, Wikidata now goes down too
+    subtitle: Share of requests to Wikimedia domains that failed during blocking periods
+    language: en
+    source: Teplitsa (te-st.org) measurements
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-23
+    caveat: Russian data centers, IPv4. Times in UTC. SNI is the site name a browser sends when it opens a connection. For the other five Wikimedia domains tested, 71–80% of requests fail under IP blocking.
+    files:
+      svg:
+        path: wikimedia-domains-sni-ip-riposte-en-article.svg
+        sha256: 5aace87b917d366c46d4763c6e2eef55c2691c567578b949ce6070803541e444
+      png:
+        path: wikimedia-domains-sni-ip-riposte-en-article.png
+        sha256: a4d627d24cf1dc4f79f78a69cf0fb45d9546a7a23ba068a37aca863df1342e92
+      data:
+        path: wikimedia-domains-sni-ip-riposte-en-article.csv
+        sha256: 4a5074215bd1133041392dd18456e45bc7b88a1b01f0970e358a798b3f32f703

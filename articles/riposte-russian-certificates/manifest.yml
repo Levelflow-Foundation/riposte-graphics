@@ -1,0 +1,84 @@
+schema_version: 1
+article_id: riposte-russian-certificates
+license: CC BY 4.0
+charts:
+  - name: ru-certificates-90-days-en-article
+    title: By December, three in four state certificates lasted just 90 days
+    subtitle: Certificates valid for up to 100 days among those issued by Russia’s state certificate authority, by month, 2025–2026
+    language: en
+    source: ru-ct-mirror, calculations by Teplitsa
+    data_source: ru-ct-mirror, calculations by Teplitsa
+    source_url: null
+    data_url: null
+    as_of: 2026-12-29
+    caveat: December covers 1–29 December. All but five of its short certificates are valid for exactly 90 days.
+    files:
+      svg:
+        path: ru-certificates-90-days-en-article.svg
+        sha256: 45f7266e798b931cbd4eb3b5b8a210c252984dc27dffc23492e9a60131eb3159
+      png:
+        path: ru-certificates-90-days-en-article.png
+        sha256: 65dd19bf35cd12afb56d4601ce967ff385339a28b0cadff3580e3fe8c5fc89e0
+      data:
+        path: ru-certificates-90-days-en-article.csv
+        sha256: 3af61637156e99a805d719868318f93a061944273c17e90a5994589f7a4f769d
+  - name: ru-certificates-faulty-en-article
+    title: Faulty Russian state certificates rose almost fivefold in 2026
+    subtitle: Certificates that break the technical standard, by year of issue. All were issued by Russia’s state certificate authority
+    language: en
+    source: ru-ct-mirror, calculations by Teplitsa
+    data_source: ru-ct-mirror, calculations by Teplitsa
+    source_url: null
+    data_url: null
+    as_of: 2026-12-29
+    caveat: "Under each year: the share of faulty certificates among all certificates in Russian transparency logs. The logs start in April 2022."
+    files:
+      svg:
+        path: ru-certificates-faulty-en-article.svg
+        sha256: 435cca944fa225c4b50986a9645d42769547ba12a8f31813644d12ae87c7a583
+      png:
+        path: ru-certificates-faulty-en-article.png
+        sha256: bef65ada76c363e41016a4424b7d279e9b341cccb75bd4f1c80a0f960aebb1d5
+      data:
+        path: ru-certificates-faulty-en-article.csv
+        sha256: aae4b05f55485586cef826850e7606b277aa20bc3f87644d67442e0de15ebd5b
+  - name: ru-certificates-new-domains-en-article
+    title: Russian certificates now spread 8.5 times faster than in 2025
+    subtitle: New domains in Russian certificate transparency logs, by month, 2022–2026
+    language: en
+    source: ru-ct-mirror, calculations by Teplitsa
+    data_source: ru-ct-mirror, calculations by Teplitsa
+    source_url: null
+    data_url: null
+    as_of: 2026-12-29
+    caveat: December covers 1–29 December. Each domain is counted once, in the month it got its first certificate.
+    files:
+      svg:
+        path: ru-certificates-new-domains-en-article.svg
+        sha256: da166fb56fbe203f77b7ed412ccc99335b480fa2ae4742990b8b29ff7dda582c
+      png:
+        path: ru-certificates-new-domains-en-article.png
+        sha256: 298ee24237d70ad50720dbce27fedc53eda36e86ae51f3f1c62deff61ddcc9b2
+      data:
+        path: ru-certificates-new-domains-en-article.csv
+        sha256: 18133ccc5e3eb560d075c86b0b61774042b19c011c915e2d8dd9f8da97b250f5
+  - name: ru-certificates-top-holders-en-article
+    title: Six of the ten largest holders of Russian state certificates are banks
+    subtitle: Certificates issued by Russia’s state certificate authority since April 2022, by the organisation named in the certificate
+    language: en
+    source: ru-ct-mirror, calculations by Teplitsa
+    data_source: ru-ct-mirror, calculations by Teplitsa
+    source_url: null
+    data_url: null
+    as_of: 2026-12-29
+    caveat: One in four state certificates names no organisation and is not counted. Expired certificates are included. Spellings of the same name are merged, subsidiaries are counted separately.
+    files:
+      svg:
+        path: ru-certificates-top-holders-en-article.svg
+        sha256: 3001e9ba00cc4073e7b6aed98d334ec140a4631cdb616cec9e9f16cf3bc06851
+      png:
+        path: ru-certificates-top-holders-en-article.png
+        sha256: a3fcd97c910d1294e9ed6c83272831bb3ae148c3205de5375232e7a4f037fd7e
+      data:
+        path: ru-certificates-top-holders-en-article.csv
+        sha256: b25408b8a3207020534737b204b9a948546728aceaec07fa0bc9886f848199b2

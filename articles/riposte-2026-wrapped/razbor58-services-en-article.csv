@@ -1,0 +1,6 @@
+service,how,what,months,status,status_text,highlight
+Wikipedia,"TSPU filtering, on a schedule, by IP address and name (SNI)",Down for several hours on 28 August; blocked every 2 hours since 11 December,8;12,blocked,Still blocked every 2 hours,yes
+App Store,One IP address blocked,Failed for some users in July and September,7;9;12,slow,"Works, but IP address 151.101.195.6 barely responds on some networks",no
+PyPI,Individual IP addresses of the Fastly CDN blocked,Three of four IP addresses cut off from November,11;12,available,All four IP addresses have responded at our test points since 26 December,no
+GitHub,"Fault on the TransTelecom network, probably TSPU",Disruptions in May; lost connections and a court case in December,5;12,slow,Site and git clone work; some connections drop on a home network in St Petersburg,no
+npm website,Presumably targeted blocking by TSPU,"Failed over IPv4 on two networks, 22-24 Dec",12,available,Works,no

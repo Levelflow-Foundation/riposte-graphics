@@ -1,0 +1,11 @@
+rank,owner_en,owner_ru,type,certificates,approximate,note_en,note_ru
+1,Sberbank,Сбербанк,bank,2050,yes,,
+2,VK,VK,company,1098,no,Owner of the VKontakte social network,владелец соцсети «ВКонтакте»
+3,VTB,ВТБ,bank,992,no,,
+4,Alfa-Bank,Альфа-банк,bank,876,no,,
+5,Sovcombank,Совкомбанк,bank,763,no,,
+6,Centre of Loyalty Programs,Центр программ лояльности,company,732,no,Runs Sberbank’s bonus programme,бонусная программа Сбербанка
+7,Gazprombank,Газпромбанк,bank,719,no,,
+8,Credit Bank of Moscow,Московский кредитный банк,bank,623,no,,
+9,MTS,МТС,company,601,no,Mobile operator,мобильный оператор
+10,Rostelecom,Ростелеком,company,544,no,Telecom operator,оператор связи
