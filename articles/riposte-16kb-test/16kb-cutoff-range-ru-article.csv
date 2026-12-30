@@ -1,0 +1,5 @@
+mode_ru,mode_en,from_bytes,to_bytes,stopped,note_ru,note_en,source
+"HTTPS, стандартные настройки","HTTPS, default settings",16384,16384,yes,"девять попыток подряд","nine attempts in a row","Разбор №61, таблица результатов"
+"HTTPS, блоки по 4 КБ","HTTPS, 4 KB records",4096,24576,yes,"","","Разбор №61, таблица результатов"
+"HTTP без шифрования","HTTP, no encryption",10979,34018,yes,"пять разных отметок","five different points","Разбор №61, таблица результатов"
+"VPN-туннель поверх UDP","VPN tunnel over UDP",65536,65536,no,"Обрывов нет, 12 попыток из 12","No cutoffs in 12 of 12 attempts","Разбор №61, таблица результатов"

@@ -1,0 +1,5 @@
+step,label_ru,note_ru,label_en,note_en,source
+1,"Контрольный файл","До больших файлов, между ними и после","Control file","Before, between and after the large files","Разбор №61, раздел «Как устроен тест»"
+2,"Большие файлы, 3 попытки","Обрыв: 20 секунд без данных или соединение закрылось раньше","Large files, 3 tries each","Cutoff: no data for 20 seconds, or the connection closed early","Разбор №61, раздел «Как устроен тест»"
+3,"Пауза и повтор","Если был обрыв","Pause and retry","If there was a cutoff","Разбор №61, раздел «Как устроен тест»"
+4,"Отчёт","Журнал всех попыток","Report","Log of every attempt","Схема «Как проходит тест» в документе"

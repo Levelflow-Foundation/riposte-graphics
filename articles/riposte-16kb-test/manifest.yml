@@ -1,0 +1,84 @@
+schema_version: 1
+article_id: riposte-16kb-test
+license: CC BY 4.0
+charts:
+  - name: 16kb-cutoff-range-en-article
+    title: Without a VPN, downloads broke off in all three modes
+    subtitle: How much data arrived before the download stopped, by transfer mode, December 2026
+    language: en
+    source: our own measurements
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-30
+    caveat: One home network in Russia. Files up to 64 KB; 1 KB = 1,024 bytes.
+    files:
+      svg:
+        path: 16kb-cutoff-range-en-article.svg
+        sha256: 4575f185073ef6d0cd17ed45065ce2596ebfbd44e7286f3dc09dc6bf28a518b8
+      png:
+        path: 16kb-cutoff-range-en-article.png
+        sha256: 9e0c9e2ff17e147b4370ca4091bd4458b50589a5d8d4bc0a43b96762fd797638
+      data:
+        path: 16kb-cutoff-range-en-article.csv
+        sha256: 44f2a85873ffc3469d39b89e1d1bdd0006890404b8d4a7f2b96637cbe31ecc77
+  - name: 16kb-cutoff-range-ru-article
+    title: Без VPN загрузки обрывались во всех трёх режимах
+    subtitle: Сколько данных пришло до остановки загрузки в разных режимах, декабрь 2026 года
+    language: ru
+    source: наши замеры
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-30
+    caveat: Одна домашняя сеть в России. Файлы до 64 КБ, 1 КБ = 1024 байта.
+    files:
+      svg:
+        path: 16kb-cutoff-range-ru-article.svg
+        sha256: b2c4e695e10a6296af42b10e5835fe5d2db75c7d039fea358fa11f43e53d3d28
+      png:
+        path: 16kb-cutoff-range-ru-article.png
+        sha256: 24eb0c19e56928b4219f71ff72475a0a67aa00bdb08ef6b17821759a612d88f6
+      data:
+        path: 16kb-cutoff-range-ru-article.csv
+        sha256: 44f2a85873ffc3469d39b89e1d1bdd0006890404b8d4a7f2b96637cbe31ecc77
+  - name: 16kb-test-flow-en-article
+    title: How the test works
+    subtitle: A standard run in the browser
+    language: en
+    source: test description, version 0.13.0
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-27
+    caveat: null
+    files:
+      svg:
+        path: 16kb-test-flow-en-article.svg
+        sha256: 3af16710158cb958ffd9a276c9098ec1da580fce2e07003dc0ad7e47697431cd
+      png:
+        path: 16kb-test-flow-en-article.png
+        sha256: c6b7c938b91bcea9c9bebaae763a4c95cc627f82191ab241a68a3c7d19e6b2e8
+      data:
+        path: 16kb-test-flow-en-article.csv
+        sha256: 6e8fcf14a4374799573fdf95837653b9ee131e6d618de896e10eed68deb5d1f7
+  - name: 16kb-test-flow-ru-article
+    title: Как проходит тест
+    subtitle: Обычный запуск в браузере
+    language: ru
+    source: описание теста, версия 0.13.0
+    data_source: null
+    source_url: null
+    data_url: null
+    as_of: 2026-12-27
+    caveat: null
+    files:
+      svg:
+        path: 16kb-test-flow-ru-article.svg
+        sha256: b4eb2c8267ff1f8ce3888715583577a6b7954232ace14cac2d5046c3299a45ae
+      png:
+        path: 16kb-test-flow-ru-article.png
+        sha256: c2e5432b81573b8404e78186515c750ca5c6c2fab10ab8b3a289c0b37fb44ab2
+      data:
+        path: 16kb-test-flow-ru-article.csv
+        sha256: 6e8fcf14a4374799573fdf95837653b9ee131e6d618de896e10eed68deb5d1f7

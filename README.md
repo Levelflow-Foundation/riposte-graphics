@@ -6,6 +6,17 @@ Approved graphics for The Riposte articles and the data behind them. License: CC
 
 ## Articles
 
+### [riposte-16kb-test](articles/riposte-16kb-test/)
+
+4 graphics · as of 2026-12-30
+
+<a href="articles/riposte-16kb-test/"><img src="articles/riposte-16kb-test/16kb-cutoff-range-en-article.png" width="200" alt="Without a VPN, downloads broke off in all three modes"></a> <a href="articles/riposte-16kb-test/"><img src="articles/riposte-16kb-test/16kb-cutoff-range-ru-article.png" width="200" alt="Без VPN загрузки обрывались во всех трёх режимах"></a> <a href="articles/riposte-16kb-test/"><img src="articles/riposte-16kb-test/16kb-test-flow-en-article.png" width="200" alt="How the test works"></a> <a href="articles/riposte-16kb-test/"><img src="articles/riposte-16kb-test/16kb-test-flow-ru-article.png" width="200" alt="Как проходит тест"></a>
+
+- Without a VPN, downloads broke off in all three modes
+- Без VPN загрузки обрывались во всех трёх режимах
+- How the test works
+- Как проходит тест
+
 ### [riposte-2026-wrapped](articles/riposte-2026-wrapped/)
 
 13 graphics · as of 2026-12-29
